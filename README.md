@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Matheus%20Barbosa&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Backend%20%26%20Full%20Stack&descAlignY=60&descSize=20" alt="Matheus Barbosa" />
+# Matheus Barbosa
+
+**Desenvolvedor Backend e Full Stack**
 
 <a href="https://github.com/ObarbosaDev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Java+%7C+Node.js+%7C+TypeScript+%7C+React;Backend+e+Full+Stack+j%C3%BAnior;Constru%C3%ADdo+para+rodar+em+produ%C3%A7%C3%A3o;Aberto+a+novas+oportunidades" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Java+%7C+Node.js+%7C+TypeScript+%7C+React;Backend+e+Full+Stack+j%C3%BAnior;Constru%C3%ADdo+para+rodar+em+produ%C3%A7%C3%A3o;Aberto+a+novas+oportunidades" alt="Java, Node.js, TypeScript e React" />
 </a>
 
 <br/>
@@ -31,40 +33,17 @@ APIs REST, autenticação, bancos relacionais e CI/CD.
 
 ## Projetos
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ObarbosaDev/PedeFacil">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ObarbosaDev&repo=PedeFacil&theme=tokyonight&hide_border=true" alt="PedeFacil" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/ObarbosaDev/AgendFix">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ObarbosaDev&repo=AgendFix&theme=tokyonight&hide_border=true" alt="AgendFix" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ObarbosaDev/Girax">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ObarbosaDev&repo=Girax&theme=tokyonight&hide_border=true" alt="Girax" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/ObarbosaDev/LivreAcesso">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ObarbosaDev&repo=LivreAcesso&theme=tokyonight&hide_border=true" alt="LivreAcesso" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-**Selo** (código privado): sistema em produção para um cliente, com multi-tenant, controle de acesso por perfil, gateway de pagamento, integração com WhatsApp e CI/CD. Como o código é fechado, não está aqui, mas converso com prazer sobre a arquitetura e as decisões técnicas.
+- **[LedgerBet](https://github.com/ObarbosaDev/LedgerBet)**: processador de apostas com carteira e ledger à prova de concorrência, com idempotência persistente, inbox/outbox transacional e garantias financeiras aplicadas no próprio banco. Bun, NestJS, MikroORM, Postgres e SQS.
+- **[PedeFacil](https://github.com/ObarbosaDev/PedeFacil)**: sistema web para restaurantes independentes venderem pelo próprio canal, com cardápio digital, gestão de pedidos, pagamentos e relacionamento com clientes. Java.
+- **[AgendFix](https://github.com/ObarbosaDev/AgendFix)**: agendamento online e gestão operacional para pequenos negócios, com agenda pública sem login, ordens de serviço, equipe e relatórios. Next.js e Supabase.
+- **[Girax](https://github.com/ObarbosaDev/Girax)**: infraestrutura de receita para o aftermarket automotivo, que encontra o dinheiro parado entre o orçamento e o pagamento e mostra o que fazer para recebê-lo. Next.js e PostgreSQL.
+- **[LivreAcesso](https://github.com/ObarbosaDev/LivreAcesso)**: plataforma de gestão social desenvolvida pela HumaniTec para o Instituto Livre Acesso, centralizando alunos, responsáveis, turmas, frequência, vagas, comunicados e relatórios.
+- **Selo** (código privado): sistema em produção para um cliente, com multi-tenant, controle de acesso por perfil, gateway de pagamento, integração com WhatsApp e CI/CD. Como o código é fechado, não está aqui, mas converso com prazer sobre a arquitetura e as decisões técnicas.
 
 ## Atividade
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ObarbosaDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas" height="170" />
 <img src="https://streak-stats.demolab.com?user=ObarbosaDev&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" height="170" />
 
 <br/><br/>
